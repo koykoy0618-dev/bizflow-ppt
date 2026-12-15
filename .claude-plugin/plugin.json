@@ -1,0 +1,9 @@
+{
+  "name": "bizflow-ppt",
+  "version": "1.0.0",
+  "description": "아무 PPT(.pptx)를 BizFlow 스타일(템플릿·표·글꼴·색·카드)로 바꿔 주는 스킬",
+  "author": { "name": "koykoy0618-dev" },
+  "homepage": "https://github.com/koykoy0618-dev/bizflow-ppt",
+  "repository": "https://github.com/koykoy0618-dev/bizflow-ppt",
+  "license": "MIT"
+}

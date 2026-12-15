@@ -1,0 +1,11 @@
+{
+  "name": "bizflow-ppt",
+  "owner": { "name": "koykoy0618-dev" },
+  "plugins": [
+    {
+      "name": "bizflow-ppt",
+      "source": "./",
+      "description": "아무 PPT(.pptx)를 BizFlow 스타일로 바꿔 주는 스킬"
+    }
+  ]
+}

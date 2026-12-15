@@ -11,8 +11,10 @@ description: 아무 PPT(.pptx)를 BizFlow 스타일(2025 PPT Template - Innovati
 
 ## 빠른 사용법
 
+> `<이 스킬 폴더>`는 이 스킬이 로드될 때 알려 주는 "Base directory for this skill" 경로다. 스크립트·템플릿은 모두 그 아래(`scripts/`, `template/`)에 있다.
+
 ```bash
-python3 ~/.claude/skills/bizflow-ppt/scripts/restyle.py "입력.pptx" -o "출력_BizFlow.pptx"
+python3 "<이 스킬 폴더>/scripts/restyle.py" "입력.pptx" -o "출력_BizFlow.pptx"
 ```
 - `-o` 생략 시 `입력_BizFlow.pptx` (원본은 절대 안 건드림).
 - 필요: `python3` + `python-pptx` (`pip3 install --user python-pptx`). **`python3 -I`로 돌리지 말 것** (user site-packages를 무시해서 lxml/pptx를 못 찾음).
